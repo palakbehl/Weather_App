@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body id="body">
+    <div class="container">
+        <h1>🌤 Weather App</h1>
+        <div class="input-section">
+            <input type="text" id="locationInput" placeholder="Enter city or location">
+            <button onclick="getWeather()"><i class="fas fa-search"></i> Get Weather</button>
+        </div>
+        <button id="autoLocationBtn"><i class="fas fa-map-marker-alt"></i> Use My Location</button>
+        <div id="weatherResult" class="weather-card">
+            <!-- Weather info will appear here -->
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

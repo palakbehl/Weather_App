@@ -1,0 +1,165 @@
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background: linear-gradient(-45deg, #74ebd5, #ACB6E5, #ffb347, #ffcc33);
+    background-size: 400% 400%;
+    animation: gradientBG 15s ease infinite;
+    transition: background 1s;
+    position: relative;
+    overflow: hidden;
+}
+
+@keyframes gradientBG {
+    0% {background-position: 0% 50%;}
+    50% {background-position: 100% 50%;}
+    100% {background-position: 0% 50%;}
+}
+
+/* ---------- Container ---------- */
+.container {
+    backdrop-filter: blur(10px);
+    background: rgba(255,255,255,0.2);
+    border-radius: 20px;
+    box-shadow: 0 8px 32px 0 rgba(31,38,135,0.37);
+    padding: 30px;
+    text-align: center;
+    width: 420px;
+    transition: transform 0.3s;
+}
+
+.container:hover {
+    transform: scale(1.02);
+}
+
+h1 {
+    margin-bottom: 20px;
+    color: #fff;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+}
+
+/* ---------- Input Section ---------- */
+.input-section {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+input[type="text"] {
+    padding: 12px 15px;
+    border-radius: 10px;
+    border: none;
+    flex: 1;
+    font-size: 16px;
+    outline: none;
+}
+
+button {
+    padding: 12px 18px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #0077ff, #00c6ff);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0px 8px 20px rgba(0,0,0,0.3);
+}
+
+#autoLocationBtn {
+    margin-bottom: 25px;
+}
+
+/* ---------- Weather Card ---------- */
+.weather-card {
+    backdrop-filter: blur(8px);
+    background: rgba(255,255,255,0.25);
+    border-radius: 20px;
+    padding: 25px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+    transition: transform 0.3s, background 0.5s;
+}
+
+.weather-card:hover {
+    transform: scale(1.02);
+}
+
+.weather-card h2 {
+    margin: 10px 0;
+    font-size: 26px;
+    color: #fff;
+    text-shadow: 2px 2px 6px rgba(0,0,0,0.4);
+}
+
+.weather-card img {
+    width: 100px;
+    margin: 15px 0;
+    animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+.weather-card p {
+    margin: 5px 0;
+    font-size: 18px;
+    color: #fff;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.3);
+}
+
+.weather-card .details, .extra-details {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 15px;
+    font-size: 16px;
+    color: #fff;
+}
+
+.details span i, .extra-details span i {
+    margin-right: 5px;
+    color: #ffeb3b;
+}
+
+/* ---------- Forecast ---------- */
+.forecast {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+}
+
+.forecast .day {
+    text-align: center;
+    color: #fff;
+}
+
+.forecast .day img {
+    width: 60px;
+    animation: bounce 2s infinite;
+}
+
+/* ---------- Quotes ---------- */
+.quote {
+    font-style: italic;
+    margin-top: 15px;
+    color: #fff;
+}
+
+/* ---------- Dynamic Backgrounds ---------- */
+.sunny { background: linear-gradient(to right, #fceabb, #f8b500); }
+.cloudy { background: linear-gradient(to right, #d7dde8, #a0a5b9); }
+.rainy { background: linear-gradient(to right, #4e54c8, #8f94fb); }
+.snowy { background: linear-gradient(to right, #e0eafc, #cfdef3); }
+.mist { background: linear-gradient(to right, #d7d2cc, #304352); }
